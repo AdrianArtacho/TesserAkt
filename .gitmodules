@@ -253,3 +253,6 @@ url=https://github.com/AdrianArtacho/tesser_agogic.git
 [submodule "operators/tesser_ccTranspose"]
 	path = operators/tesser_ccTranspose
 	url = https://github.com/AdrianArtacho/tesser_ccTranspose.git
+[submodule "morphisms/tesser_mesh"]
+	path = morphisms/tesser_mesh
+	url = https://github.com/AdrianArtacho/tesser_mesh.git
