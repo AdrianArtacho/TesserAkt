@@ -1,5 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
-<title id="title">Tesserakt 2.0</title><desc id="desc">A geometric tesseract projection with four coloured sets of connections: operators, bridges, morphisms and agents.</desc>
-<rect width="1200" height="750" fill="#10131b"/><g stroke="#2a303d" stroke-width="1"><path d="M50 120H1150M50 650H1150M600 140V620"/><path d="M80 390H1120" stroke-dasharray="3 9"/></g>
-<g fill="none" stroke-width="3"><g stroke="#d5ff5f"><path d="M380 195L820 245M300 475L740 525M510 300L700 320M465 440L655 460M450 255L875 320M385 555L810 620M565 365L748 400M535 505L718 540"/></g><g stroke="#63d8ff"><path d="M380 195L300 475M820 245L740 525M510 300L465 440M700 320L655 460M450 255L385 555M875 320L810 620M565 365L535 505M748 400L718 540"/></g><g stroke="#bb9bff"><path d="M380 195L450 255M820 245L875 320M300 475L385 555M740 525L810 620M510 300L565 365M700 320L748 400M465 440L535 505M655 460L718 540"/></g><g stroke="#ff9e6b"><path d="M380 195L510 300M820 245L700 320M300 475L465 440M740 525L655 460M450 255L565 365M875 320L748 400M385 555L535 505M810 620L718 540"/></g></g>
-<g font-family="Arial,Helvetica,sans-serif" fill="#f0f2f7"><text x="50" y="82" font-size="42" font-weight="700" letter-spacing="-2">TESSERAKT <tspan fill="#d5ff5f" font-family="monospace" font-weight="400">2.0</tspan></text><text x="1150" y="76" text-anchor="end" font-family="monospace" font-size="18" fill="#a5acba">MIDI / OSC / SIGNAL FLOW</text><g font-family="monospace" font-size="20"><text x="50" y="703" fill="#d5ff5f">01 OPERATORS</text><text x="350" y="703" fill="#63d8ff">02 BRIDGES</text><text x="635" y="703" fill="#bb9bff">03 MORPHISMS</text><text x="960" y="703" fill="#ff9e6b">04 AGENTS</text></g></g></svg>
+  <title id="title">Tesserakt 2.0</title>
+  <desc id="desc">Green edges form a tesseract with violet traces of rotation. Orange pulses branch from one vertex.</desc>
+  <defs>
+    <radialGradient id="field">
+      <stop stop-color="#23263d"/><stop offset="1" stop-color="#10131b"/>
+    </radialGradient>
+    <circle id="point" r="9" fill="#eff3ff" stroke="#10131b" stroke-width="3"/>
+    <g id="pulse" fill="#ff9e6b">
+      <circle r="29" fill-opacity=".15" stroke="#ff9e6b" stroke-width="2"/>
+      <circle r="14"/><circle r="6" fill="#fff6dc"/>
+    </g>
+    <path id="trails" d="M680 114L553 130M779 220L762 396M816 148L852 215M771 141L742 200"/>
+  </defs>
+  <rect width="1200" height="750" fill="url(#field)"/>
+  <g stroke="#bb9bff" stroke-width="3" fill="none">
+    <path opacity=".3" d="M617 291L885 305L865 619L567 650ZM414 100L803 148L765 560L315 592ZM566 344L723 349L704 525L537 534ZM463 266L655 277L629 480L423 487Z"/>
+    <path opacity=".55" d="M596 288L916 287L892 650L544 649ZM384 101L819 100L773 587L284 586ZM585 340L762 340L742 536L556 535ZM481 260L689 260L661 487L442 487Z"/>
+  </g>
+  <g stroke="#d5ff5f" stroke-width="4" fill="none" stroke-linejoin="round">
+    <path d="M580 306L892 291L867 650L533 618ZM394 150L791 100L742 593L308 559ZM580 306L394 150M892 291L791 100M867 650L742 593M533 618L308 559"/>
+    <path d="M605 349L776 345L757 534L580 524ZM515 278L709 266L683 487L481 480ZM605 349L515 278M776 345L709 266M757 534L683 487M580 524L481 480"/>
+    <path d="M580 306L605 349M892 291L776 345M867 650L757 534M533 618L580 524M394 150L515 278M791 100L709 266M742 593L683 487M308 559L481 480" opacity=".78"/>
+  </g>
+  <use href="#point" x="605" y="349"/><use href="#point" x="776" y="345"/>
+  <use href="#point" x="580" y="524"/><use href="#point" x="757" y="534"/>
+  <use href="#point" x="515" y="278"/><use href="#point" x="709" y="266"/>
+  <use href="#point" x="481" y="480"/><use href="#point" x="683" y="487"/>
+  <use href="#point" x="580" y="306"/><use href="#point" x="892" y="291"/>
+  <use href="#point" x="533" y="618"/><use href="#point" x="867" y="650"/>
+  <use href="#point" x="394" y="150"/><use href="#point" x="791" y="100"/>
+  <use href="#point" x="308" y="559"/><use href="#point" x="742" y="593"/>
+  <g fill="none" stroke="#ff9e6b" stroke-linecap="round">
+    <use href="#trails" stroke-width="20" opacity=".2"/><use href="#trails" stroke-width="6"/>
+  </g>
+  <use href="#pulse" x="553" y="130"/><use href="#pulse" x="762" y="396"/>
+  <use href="#pulse" x="852" y="215"/><use href="#pulse" x="742" y="200"/>
+</svg>

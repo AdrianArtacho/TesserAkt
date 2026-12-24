@@ -1,15 +1,15 @@
 # Tesserakt 2.0 · PORTAL presentation
 
-This folder implements [MUK-research/PORTAL's version 1 contract](https://github.com/MUK-research/PORTAL/blob/main/docs/PROJECTS.md).
+This folder implements [MUK-Labs/PORTAL's version 1 contract](https://github.com/MUK-Labs/PORTAL/blob/main/docs/PROJECTS.md).
 
 - `metadata.json` owns the title, description, credits, links and thumbnail path.
-- `preview.svg` is a geometric thumbnail of the four-layer architecture.
-- `index.html` is a self-contained, silent interactive tesseract projection. It is a visual metaphor, not an emulation of a Max for Live patch.
+- `preview.svg` is a static view of the edges, rotation and pulses. The external connections appear when a visitor selects Bridges.
+- `index.html` is a self-contained, silent interactive tesseract projection. Edges represent operators. Bridges connect vertices to an IMU input and an OSC output. A rotation in the XW plane represents a morphism, and branching pulses represent cues from agents.
 - The full presentation is at `../site/`.
 
-The iframe needs only `sandbox="allow-scripts"`. It uses inline CSS and classic JavaScript; no fetches, imports, storage, audio or hardware permissions. It emits `prl:ready` and `prl:resize` with the supplied token and accepts visibility messages only from its parent with a matching nonempty token. Initial `motion=off`, reduced motion, background tabs, offscreen content and the local motion button pause animation. Parent inactivity cannot be overridden by a local control. Layer buttons and pulse work with keyboard and touch, including in a paused frame.
+The iframe needs only `sandbox="allow-scripts"`. It uses inline CSS and classic JavaScript; no fetches, imports, storage, audio or hardware permissions. It emits `prl:ready` and `prl:resize` with the supplied token and accepts visibility messages only from its parent with a matching nonempty token. PORTAL controls motion in the embed. Reduced motion, background tabs and offscreen content pause animation. On the full site the canvas itself toggles motion with a click, tap, Enter or Space. The four layer buttons work while paused. Select Morphisms again to advance the rotation or Agents to cue a new pulse.
 
-The scene source is `site/scene.js`. Run `python scripts/build-site.py` after changing it or the preview template/style in that script; commit the regenerated `portal/index.html` alongside the source. The build copies both `site/` and `portal/` to `_site/`, without checking out any device submodules.
+The illustration and full site share `site/scene.js` and `site/layer-key.css`. After changing either file or the template in `scripts/build-site.py`, run `python scripts/build-site.py` and commit the regenerated `portal/index.html` alongside the source. The build copies both `site/` and `portal/` to `_site/`, without checking out any device submodules.
 
 Register only this pointer in the central portal:
 

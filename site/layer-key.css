@@ -1,0 +1,15 @@
+/* Pair the geometry with its name, including when motion is paused. */
+.layer-controls button{display:flex;align-items:center;gap:12px;min-width:0}
+.layer-controls button span:last-child{font:14px/1.2 Arial,Helvetica,sans-serif}
+.layer-controls small{display:block;margin-top:2px;color:var(--muted);font:11px/1.2 monospace}
+.layer-controls .symbol{display:block;position:relative;width:15px;height:15px;flex:none;margin:0 2px;color:var(--layer)}
+[data-layer="0"] .symbol{height:2px;background:currentColor;transform:rotate(-35deg)}
+[data-layer="0"] .symbol:before,[data-layer="0"] .symbol:after{content:"";position:absolute;top:-1.5px;left:-2px;border-radius:50%;width:5px;height:5px;background:currentColor}
+[data-layer="0"] .symbol:after{left:auto;right:-2px}
+[data-layer="1"] .symbol:before{content:"⇄";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font:22px/1 Arial,sans-serif}
+[data-layer="2"] .symbol{border:2px solid;border-right-color:transparent;border-radius:50%;transform:rotate(15deg)}
+[data-layer="2"] .symbol:after{content:"";position:absolute;right:-2px;top:-2px;border-right:2px solid;border-bottom:2px solid;width:5px;height:5px}
+[data-layer="3"] .symbol{border-radius:50%;border:1px solid;outline:1px solid #ff9e6b80;outline-offset:3px}
+[data-layer="3"] .symbol:after{content:"";position:absolute;inset:3px;border-radius:50%;background:currentColor}
+canvas[role=button]:not([aria-disabled=true]){cursor:pointer}
+canvas:focus-visible{outline:2px solid #d5ff5f;outline-offset:-2px}
